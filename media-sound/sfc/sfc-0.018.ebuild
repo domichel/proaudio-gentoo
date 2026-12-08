@@ -28,7 +28,7 @@ src_prepare() {
 
 	# Corrige l'oubli de version "0.17" dans la barre de titre de la fenêtre
 	find . -maxdepth 3 -type f \
-		-exec sed -i 's/v0.017/v0.018}/g' {} + || die
+		-exec sed -i 's/v0.017/v0.018/g' {} + || die
 	eautoreconf
 }
 
