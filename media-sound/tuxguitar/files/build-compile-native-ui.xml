@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<project name="maven-antrun-" default="compile-native-ui"  >
+<target name="compile-native-ui">
+  <exec failonerror="true" dir="../../..//TuxGuitar-synth-lv2/src/main/cxx/" executable="make">
+    <env value="g++" key="CXX"/>
+    <env value="-I/usr/include/lilv-0/lilv -I/usr/include/suil-0/suil `pkg-config Qt6Core5Compat --cflags` `pkg-config Qt6Widgets --cflags` -fPIC -fpermissive" key="CFLAGS"/>
+    <env value="-fPIC" key="LDFLAGS"/>
+    <env value="-llilv-0 -lsuil-0 -lpthread `pkg-config Qt6Core5Compat --libs` `pkg-config Qt6Widgets --libs`" key="LDLIBS"/>
+    <env value="-L/usr/lib" key="LDPATH"/>
+    <env value="tuxguitar-synth-lv2.bin" key="BINARY"/>
+  </exec>
+</target>
+</project>
