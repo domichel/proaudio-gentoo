@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://gentoo.org">
+<pkgmetadata>
+	<maintainer type="person">
+		<email>votre-email@exemple.org</email>
+		<name>Mainteneur Local</name>
+	</maintainer>
+	<longdescription lang="en">
+		SoundFontCombi (sfc) is a MIDI router designed to mix and split the
+		sounds of up to six MIDI sound devices across eight keyboard zones,
+		with automated ALSA Sequencer connections and bank management.
+	</longdescription>
+</pkgmetadata>
